@@ -1,0 +1,126 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fafafa;
+}
+
+header {
+  background: #222;
+  color: #fff;
+  padding: 1rem 2rem;
+}
+
+h1 {
+  margin: 0;
+}
+
+section {
+  padding: 1rem 2rem;
+}
+
+#load-section {
+  border-bottom: 1px solid #ddd;
+  background: #f5f5f5;
+}
+
+#controls {
+  border-bottom: 1px solid #ddd;
+  background: #fcfcfc;
+}
+
+.controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+label {
+  font-size: 0.9rem;
+}
+
+select {
+  margin-left: 0.5rem;
+}
+
+#main-content {
+  display: flex;
+  min-height: 60vh;
+}
+
+/* Course list */
+#course-list-section {
+  flex: 0 0 30%;
+  border-right: 1px solid #ddd;
+  background: #fff;
+  overflow-y: auto;
+}
+
+#course-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.course-item {
+  border-bottom: 1px solid #eee;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  background: #fff;
+}
+
+.course-item:hover {
+  background: #f0f0f0;
+}
+
+.course-item.active {
+  background: #e0ecff;
+}
+
+/* Details panel */
+#course-details {
+  flex: 1;
+  padding: 1.5rem 2rem;
+  background: #fff;
+}
+
+#course-details h2 {
+  margin-top: 0;
+}
+
+.detail-row {
+  margin-bottom: 0.5rem;
+}
+
+.detail-label {
+  font-weight: bold;
+}
+
+.placeholder {
+  color: #777;
+}
+
+/* Messages */
+.message {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.message.error {
+  color: #c00;
+}
+
+.message.success {
+  color: #0a6;
+}
+
+/* Small tweaks */
+#file-input {
+  margin-right: 0.75rem;
+}
+
+#file-name {
+  font-size: 0.9rem;
+  color: #555;
+}
